@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Payment Copilot · Numpay Labs</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <nav>
+        <b>numpay<span aria-hidden="true">.</span></b
+        ><span>OPEN LABS / DEVELOPER DEMO</span>
+      </nav>
+      <header>
+        <p class="eyebrow">PAYMENTS, MADE UNDERSTANDABLE</p>
+        <h1>Payment Copilot</h1>
+        <p>
+          Turn a payment instruction into an editable review. Try the local
+          parser or connect a language model.
+        </p>
+      </header>
+      <div class="grid">
+        <section class="card">
+          <h2>Try it yourself</h2>
+          <label for="prompt">Payment instruction</label
+          ><textarea id="prompt">
+Send $25.50 USDC to alex@example.com for lunch</textarea
+          ><button id="parse">Prepare review</button
+          ><button id="sample" class="secondary">Try a phone number</button>
+          <div id="editor" hidden>
+            <label for="recipient">Recipient</label
+            ><input id="recipient" /><label for="amount">USDC amount</label
+            ><input id="amount" inputmode="decimal" /><button id="confirm">
+              Confirm sample payment
+            </button>
+          </div>
+          <p id="status" role="status" aria-live="polite"></p>
+        </section>
+        <section class="card">
+          <h2>Review the result</h2>
+          <div id="review"></div>
+          <pre id="result">Your result will appear here.</pre>
+        </section>
+      </div>
+      <footer>
+        <p class="notice">Sample mode. No real payment is created or sent.</p>
+        <a href="https://github.com/NumPay-Payments/numpay-payment-copilot"
+          >Source code</a
+        >
+        · <a href="https://docs.numpay.app">Numpay documentation</a>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

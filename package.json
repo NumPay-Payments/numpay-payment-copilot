@@ -1,0 +1,15 @@
+{
+  "name": "numpay-payment-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a payment instruction into an editable review. Try the local parser or connect a language model.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test"
+  }
+}
